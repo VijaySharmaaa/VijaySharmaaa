@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="330" height="226" viewBox="0 0 330 226">
+<style>
+  .t { font: 600 18px 'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif; fill: #e11d2e; }
+  .l { font: 400 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif; fill: #e5e7eb; }
+  .v { font: 700 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif; fill: #ffffff; }
+  .m { font: 400 12px 'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif; fill: #9ca3af; }
+  .fade { opacity: 0; animation: in .6s ease-out forwards; }
+  @keyframes in { to { opacity: 1; } }
+</style>
+<rect x="0.5" y="0.5" width="329" height="225" rx="8" fill="#040308" stroke="#182d6a"/>
+<text x="25" y="35" class="t">Vijay&#x27;s GitHub Stats</text>
+<g class="fade" style="animation-delay:0ms"><circle cx="31" cy="65" r="4" fill="#4f6bd8"/><text x="45" y="70" class="l">Total stars earned:</text><text x="300" y="70" class="v" text-anchor="end">2</text></g>
+<g class="fade" style="animation-delay:120ms"><circle cx="31" cy="91" r="4" fill="#4f6bd8"/><text x="45" y="96" class="l">Commits (past year):</text><text x="300" y="96" class="v" text-anchor="end">693</text></g>
+<g class="fade" style="animation-delay:240ms"><circle cx="31" cy="117" r="4" fill="#4f6bd8"/><text x="45" y="122" class="l">Pull requests:</text><text x="300" y="122" class="v" text-anchor="end">2</text></g>
+<g class="fade" style="animation-delay:360ms"><circle cx="31" cy="143" r="4" fill="#4f6bd8"/><text x="45" y="148" class="l">Issues:</text><text x="300" y="148" class="v" text-anchor="end">0</text></g>
+<g class="fade" style="animation-delay:480ms"><circle cx="31" cy="169" r="4" fill="#4f6bd8"/><text x="45" y="174" class="l">Public repos:</text><text x="300" y="174" class="v" text-anchor="end">11</text></g>
+<g class="fade" style="animation-delay:600ms"><circle cx="31" cy="195" r="4" fill="#4f6bd8"/><text x="45" y="200" class="l">Followers:</text><text x="300" y="200" class="v" text-anchor="end">1</text></g>
+</svg>
